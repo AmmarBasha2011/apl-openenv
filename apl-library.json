@@ -1,0 +1,20 @@
+{
+  "name": "openenv",
+  "package": "openenv",
+  "version": "1.0.0",
+  "title": "مكتبة openenv — مكتبة openenv للغة APL للغة APL",
+  "description": "مكتبة openenv للغة APL. كلمات عربية للغة APL تلف حزمة openenv.",
+  "entry": "openenv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openenv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openenv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openenv"
+}
