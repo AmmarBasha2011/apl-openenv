@@ -24,15 +24,10 @@ pip install openenv
 
 ## الكلمات اللي بتضيفها
 
-**1244 عنصراً عربياً** (الدوال: 1064، الثوابت: 180).
+**1239 عنصراً عربياً** (الدوال: 1059، الثوابت: 180).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `وبينينف_اوتو_اوتو_اكتيون_اوتو_اكتيون` | `openenv.auto.auto_action.AutoAction` | دالة |
-| `وبينينف_اوتو_اوتو_اكتيون_اوتو_اكتيون_جلب_اكتيون_معلومات` | `openenv.auto.auto_action.AutoAction.get_action_info` | دالة |
-| `وبينينف_اوتو_اوتو_اكتيون_اوتو_اكتيون_فروم_هوب` | `openenv.auto.auto_action.AutoAction.from_hub` | دالة |
-| `وبينينف_اوتو_اوتو_اكتيون_اوتو_اكتيون_فروم_ينف` | `openenv.auto.auto_action.AutoAction.from_env` | دالة |
-| `وبينينف_اوتو_اوتو_اكتيون_اوتو_اكتيون_قائمة_اكتيونس` | `openenv.auto.auto_action.AutoAction.list_actions` | دالة |
 | `وبينينف_اوتو_اوتو_ينف_اوتو_ينف` | `openenv.auto.auto_env.AutoEnv` | دالة |
 | `وبينينف_اوتو_اوتو_ينف_اوتو_ينف_جلب_ينف_كلاس` | `openenv.auto.auto_env.AutoEnv.get_env_class` | دالة |
 | `وبينينف_اوتو_اوتو_ينف_اوتو_ينف_جلب_ينف_معلومات` | `openenv.auto.auto_env.AutoEnv.get_env_info` | دالة |
